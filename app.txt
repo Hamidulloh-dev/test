@@ -1,0 +1,94 @@
+## React Hooks Form
+
+**1. React Hook Form da formani validatsiya qilish uchun qaysi prop ishlatiladi?**
+b) rules
+
+**2. useForm hook qaysi qiymatlarni qaytaradi?**
+d) Barcha yuqoridagilar
+
+**3. React Hook Form da input qiymatini olish uchun qaysi funksiyadan foydalaniladi?**
+b) watch()
+
+**4. React Hook Form da form submit qilishdan oldin validatsiya o'tkazish uchun qaysi method ishlatiladi?**
+b) trigger()
+
+**5. React Hook Form da dinamik fieldlar bilan ishlash uchun qaysi hookdan foydalaniladi?**
+a) useFieldArray
+
+**6. TanStack Query da ma'lumotlarni fetch qilish uchun qaysi hookdan foydalaniladi?**
+b) useQuery
+
+**7. useQuery hook da cache vaqtini belgilash uchun qaysi option ishlatiladi?**
+a) cacheTime
+
+**8. TanStack Query da ma'lumotlarni yangilash uchun qaysi hookdan foydalaniladi?**
+b) useMutation
+
+**9. Query ma'lumotlarini manual ravishda yangilash uchun qaysi funksiyadan foydalaniladi?**
+d) update()
+
+**10. TanStack Query da optimistic update qilish uchun qaysi callback ishlatiladi?**
+b) onMutate
+
+## Zustand
+
+**11. Zustand store yaratish uchun qaysi funksiyadan foydalaniladi?**
+c) create
+
+**12. Zustand da state ni yangilash uchun qaysi parametrdan foydalaniladi?**
+b) set
+
+**13. Zustand da middleware qo'shish uchun qaysi sintaksis ishlatiladi?**
+c) middleware(create(...))
+
+**14. Zustand store da async action yaratish uchun qanday yondashuv ishlatiladi?**
+d) Barcha yuqoridagilar
+
+**15. Zustand da persist middleware ishlatganda qaysi parametr majburiy?**
+a) name
+
+## React Router
+
+**16. React Router v6 da yo'lni aniqlash uchun qaysi komponent ishlatiladi?**
+a) Route
+
+**17. Nested routing yaratish uchun qaysi komponent ishlatiladi?**
+c) Outlet
+
+**18. Programmatic navigation uchun qaysi hookdan foydalaniladi?**
+b) useNavigate
+
+**19. URL parametrlarini olish uchun qaysi hookdan foydalaniladi?**
+a) useParams
+
+**20. React Router da protected route yaratish uchun qanday yondashuv ishlatiladi?**
+d) Barcha yuqoridagilar
+
+## Umumiy React
+
+**21. React Hook Form, TanStack Query va Zustand ni birgalikda ishlatishda qaysi pattern eng yaxshi?**
+a) Global state uchun Zustand, server state uchun TanStack Query, form state uchun React Hook Form
+
+**22. TanStack Query bilan Zustand ni integratsiya qilishda qaysi yondashuv to'g'ri?**
+a) Query natijalarini Zustand store ga saqlash
+b) Zustand state ni query key sifatida ishlatish
+c) Ikkala yondashuvni ham ishlatish
+d) Ularni alohida saqlash
+
+**23. React Router da lazy loading qilish uchun qaysi React API ishlatiladi?**
+a) React.lazy()
+b) React.Suspense()
+c) React.memo()
+d) React.forwardRef()
+
+**24. Form validation da server va client side validation ni birgalikda qanday amalga oshirish mumkin?**
+a) Faqat client side validation
+b) Faqat server side validation
+c) Client side uchun React Hook Form, server side uchun TanStack Query mutation
+d) Custom validation logic yozish
+
+**25. Performance optimization uchun qaysi yondashuv eng samarali?**
+a) React.memo() barcha komponentlarga qo'llash
+b) Zustand selector funktiyalaridan foydalanish
+c) TanStack Query cache optimization
+d) Barcha yuqoridagilar to'g'ri ishlatilganda
