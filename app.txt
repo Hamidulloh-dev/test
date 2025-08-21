@@ -70,25 +70,13 @@ d) Barcha yuqoridagilar
 a) Global state uchun Zustand, server state uchun TanStack Query, form state uchun React Hook Form
 
 **22. TanStack Query bilan Zustand ni integratsiya qilishda qaysi yondashuv to'g'ri?**
-a) Query natijalarini Zustand store ga saqlash
-b) Zustand state ni query key sifatida ishlatish
 c) Ikkala yondashuvni ham ishlatish
-d) Ularni alohida saqlash
 
 **23. React Router da lazy loading qilish uchun qaysi React API ishlatiladi?**
 a) React.lazy()
-b) React.Suspense()
-c) React.memo()
-d) React.forwardRef()
 
 **24. Form validation da server va client side validation ni birgalikda qanday amalga oshirish mumkin?**
-a) Faqat client side validation
-b) Faqat server side validation
 c) Client side uchun React Hook Form, server side uchun TanStack Query mutation
-d) Custom validation logic yozish
 
 **25. Performance optimization uchun qaysi yondashuv eng samarali?**
-a) React.memo() barcha komponentlarga qo'llash
-b) Zustand selector funktiyalaridan foydalanish
-c) TanStack Query cache optimization
 d) Barcha yuqoridagilar to'g'ri ishlatilganda
